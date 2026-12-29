@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1484">
+ <defs><filter id="soft"><feGaussianBlur stdDeviation="2"/></filter><filter id="hem"><feGaussianBlur stdDeviation="22"/></filter><linearGradient id="blend" x2="0" y2="1"><stop offset=".77" stop-color="white"/><stop offset=".88" stop-color="white" stop-opacity="0"/></linearGradient></defs>
+ <path fill="url(#blend)" filter="url(#soft)" d="M109 1494 Q75 1380 73 1270 Q87 1144 138 1138 L223 1122 Q258 1044 259 972 L250 910 C198 776 352 684 438 784 Q471 818 478 889 Q491 910 482 941 L498 1016 Q542 998 561 957 L560 942 Q530 916 519 849 Q513 812 526 770 L525 745 L531 699 Q509 648 548 620 Q578 593 638 594 Q682 580 730 613 Q757 632 755 657 Q789 668 760 761 Q780 773 759 831 Q753 849 741 846 L745 911 Q772 924 781 944 L805 971 L971 1049 Q1006 1067 1013 1112 L1028 1176 Q991 1367 812 1390 L620 1494Z"/>
+ <path fill="white" filter="url(#hem)" d="M92 1200 L988 1200 L983 1250 Q926 1350 817 1380 L610 1510 L120 1510 Z"/>
+</svg>

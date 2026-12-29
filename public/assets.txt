@@ -1,0 +1,53 @@
+RICKY SACHIN & BENISHA   /   PHOTOGRAPHY GUIDE
+
+Use the following prompts for individual replacements in public/.
+Match the existing crops. All scenic photographs are generated stand-ins,
+not documentary images of the actual church or road. Keep natural light,
+tactile detail and restrained film grain. Avoid illustrations and CGI.
+
+04  car.webp   /   Transparent
+Overhead real vintage royal-blue convertible driving toward bottom of
+frame, cream leather seats, navy-suited groom, bride with a small white
+lace veil streaming behind them, faces hidden, isolated clean silhouette.
+
+05  chapel.webp   /   1:2 portrait
+Symmetric real stone chapel interior at blue twilight. Tall central
+Gothic arched window with blue glass, candles down both sides, cool
+ambient light, warm flickering reflections, empty central aisle.
+
+06  couple.webp   /   Transparent lossless WebP
+Source only. Mask the original couple out of the supplied portrait,
+preserving exact pixels. Never generate, recolour or retouch them.
+The website adds the rim light, mist and foreground florals separately.
+
+07  flowers.webp   /   Transparent
+Soft-focus horizontal wedding arrangement of real ivory garden roses,
+jasmine clusters and dark leaves, warm highlights from nearby candles.
+
+10  bow.png   /   Transparent
+Front-facing real hand-tied royal blue silk satin bow with two tails,
+soft highlights on the folded loops, deep shadows under the knot.
+
+12  share.jpg   /   1200 × 630
+Compose from the original cutout, chapel and roses. No generated people.
+Ivory script names and champagne date at left on navy. Rebuild with
+bash make-preview.sh after changing names or dates.
+
+01  sea.webp
+Photorealistic distant white church on the sea at dawn, couple walking away. Replace the original paved aisle with fresh natural grass, small pink flower clusters on both edges receding in perspective, plain grass centre, gentle contact shadows beneath shoes and bridal train. Keep the composition and horizon unchanged.
+
+02  matte.webp
+Overhead macro photo of a single blank round handmade matte royal blue
+wax seal with natural irregular edges, no trim or lettering, transparent
+background. Apply the gold initials as live Marcellus text in the page.
+
+Coastal details, isolated transparent photographic layers
+
+skiff.webp — Distant small wooden fishing boat, weathered brown hull,
+single pole, profile view, subtle reflection on calm water.
+clouds.webp — A few elongated fine wisps of cirrus, warm peach edges
+and creamy tops, long lens in early morning light, no sky.
+birds.webp — Three tiny distant seabirds at varied heights, wings
+outstretched, seen in profile against dawn light. Transparent background.
+drop1.webp — A single blush pink rose petal in soft natural light,
+gently curved, isolated against transparency.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 1609">
+ <defs>
+  <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <filter id="sheer"><feGaussianBlur stdDeviation="4"/></filter>
+ </defs>
+ <g fill="white">
+  <path opacity=".97" filter="url(#sheer)" d="M756 789 Q807 802 854 923 Q1030 1250 1185 1620 H912 L774 1060 Z"/>
+  <path filter="url(#soft)" d="M332 1611 Q212 1594 189 1540 L202 1460 C161 1380 119 1310 101 1190 Q94 1070 132 1022 Q219 958 319 904 L354 863 Q333 812 339 758 L349 688 L357 648 Q334 593 374 570 Q413 537 478 544 Q534 531 573 573 Q612 610 597 657 L584 710 Q607 720 581 766 L567 788 Q608 733 696 745 Q774 750 797 835 Q837 982 781 1067 L796 1111 Q920 1143 937 1208 Q1006 1390 1007 1458 Q1015 1548 910 1630 Z"/>
+ </g>
+</svg>

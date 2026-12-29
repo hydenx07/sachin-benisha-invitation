@@ -1,0 +1,271 @@
+*{box-sizing:border-box}
+button,a{cursor:pointer;color:inherit;background:none;border:none;font:inherit;text-decoration:none;padding:0;touch-action:manipulation}
+nav{position:absolute;z-index:6;inset:max(20px,env(safe-area-inset-top)) 3.5vw auto;display:flex;align-items:center;pointer-events:none}
+nav button{pointer-events:auto;display:flex;align-items:center;justify-content:center;border:1px solid #f5ddb677;background:#061534bd;color:white;height:44px;min-width:44px;border-radius:24px;backdrop-filter:blur(10px)}
+.lang{margin-left:auto;gap:10px;padding:0 16px;font:13px var(--label)}
+b{font-weight:400}b[aria-current=true]{color:#ffda96;font-weight:bold}
+.lang i{height:15px;width:1px;background:#ffffff5e}
+section{overflow:hidden;position:relative}
+@media(prefers-reduced-motion:reduce){
+*{transition:none!important;animation:none!important}
+}
+:root{--lane:44px}
+nav{left:3.5vw}
+.lane{pointer-events:none}
+.playback{position:fixed;z-index:5;right:calc(6px + env(safe-area-inset-right));bottom:calc(9px + env(safe-area-inset-bottom));width:44px;height:44px;display:grid;place-items:center;pointer-events:auto}
+.playback svg{box-sizing:content-box;padding:6px;border-radius:50%;color:white;background:#1f3a9399}
+.route{position:fixed;z-index:-1;left:50%;width:44px;margin-left:-22px;top:max(15px,env(safe-area-inset-top));bottom:calc(var(--chapel-size) + var(--closing-space) - 4px + env(safe-area-inset-bottom));pointer-events:none}
+.route img{transition:opacity .14s linear;position:absolute;left:8px;top:0;width:28px;filter:drop-shadow(0 2px 2px #0615344d)}
+nav button{position:relative;height:32px;min-width:32px;border:1px solid var(--blue);background:transparent;color:var(--blue);backdrop-filter:none}
+nav button:after{content:'';position:absolute;inset:-6px}
+nav svg{width:16px;height:16px}
+nav .lang{font:400 11px Marcellus,'Noto Serif Tamil',serif;gap:7px;padding:0 11px}
+.lang i{background:#1f3a9366;height:12px}
+.lang b[aria-current=true]{color:var(--blue);font-weight:400}
+.lang b[aria-current=false]{opacity:.65}
+
+main>.hero{padding:0}
+.hero .painting{display:block;width:100%;height:auto}
+.hero .skybursts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garden-seam{position:relative;z-index:1;height:0;pointer-events:none}
+.garden-seam img{display:block;width:100%;height:min(26vw,320px);transform:translateY(-57%);filter:drop-shadow(0 5px 5px #76421338)}
+
+.families{
+ padding:clamp(35px,6svh,60px) var(--lane);
+ position:relative;isolation:isolate;display:grid;justify-items:center;
+ font:400 14px/1.6 var(--family-type);color:var(--blue)
+}
+.family-arch{
+ width:min(100%,440px);position:relative;isolation:isolate;
+ min-height:min(86svh,720px);padding:clamp(64px,10svh,95px) 10px clamp(48px,8svh,82px);
+ display:grid;align-items:center
+}
+.family-arch:after{
+ content:"";position:absolute;left:50%;width:min(65%,24svh,198px);aspect-ratio:3;
+ background:url(/roses.png) center/contain no-repeat;top:0;transform:translate(-50%,-44%)}
+.family-arch:after{top:auto;bottom:0;transform:translate(-50%,49%) scaleX(-1)}
+.family-text{display:grid;justify-items:center;gap:clamp(14px,3.5svh,34px)}
+.family-label,.relation{text-transform:uppercase;letter-spacing:.17em}
+.family-label{display:flex;align-items:center;justify-content:center;gap:9px;font-size:11px;max-width:240px;text-wrap:balance}
+.family-label:before,.family-label:after{content:"";background:var(--gold);height:1px;flex:0 0 20px}
+.families .family-text p{font:inherit;max-width:215px;text-wrap:balance;margin:0}
+.families .family-person h2{font:400 24px/1.3 var(--family-type);letter-spacing:.08em;text-transform:uppercase;margin-bottom:clamp(8px,1.8svh,17px)}
+.relation{color:#987030;font-size:10px;letter-spacing:.22em;margin-bottom:5px}
+.family-amp{font:400 25px/1 Marcellus,serif;color:#b68a43}
+.families:lang(ta) :is(.family-label,.relation,h2){letter-spacing:0}
+@media(max-height:700px){
+ .families{padding-block:30px}
+ .family-arch{padding-block:55px 39px;min-height:87svh}
+ .family-text{gap:clamp(10px,2.1svh,15px)}
+ .families .family-person h2{margin-bottom:6px}
+}
+
+:root{
+ --blue:#1f3a93;--ivory:#faf5e9;--gold:#b39256;--navy:#061534;
+ --family-type:Marcellus,'Noto Serif Tamil',serif;--label:var(--family-type);
+ font:400 14px/1.5 var(--family-type);color:var(--blue);text-align:center;font-synthesis:none
+}
+html,body{background-color:var(--ivory)}
+main{position:relative;isolation:isolate;background:var(--ivory)}
+h1,h2,h3,strong{margin:0;font-weight:400}
+h2{font-size:26px;letter-spacing:.025em}
+small,.action,.directions{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.15em}
+.save{padding-top:36px}
+.save h2{margin-bottom:28px}
+.untie{display:block;width:100%;padding-block:5px 12px}
+.untie span{display:grid;place-items:center;position:relative}
+.untie span:before{content:"";position:absolute;width:100%;height:18px;top:34%;transform:translateY(-50%);
+ background:linear-gradient(#162d72,#3761c1 12%,#244aa7 25%,#122e80 65%,#0b215d 93%,#2249a2);transition:scale .55s}
+.untie img{position:relative;width:134px;display:block;transition:transform .55s,opacity .48s}
+.untie small{margin-top:18px;transition:opacity .3s}
+.pull img{transform:scale(1.6,.1);opacity:0}
+.pull span:before{scale:1 0}
+.pull small{opacity:0}
+.save [role=status]{padding-inline:var(--lane)}
+.date{display:flex;align-items:center;justify-content:center;gap:14px;font-size:64px;line-height:1.17;margin:2px auto}
+.date small{flex:0 1 106px;padding:9px 0;border-block:1px solid #c9a46a99}
+.ceremony-time{font-size:16px;letter-spacing:.06em;text-transform:uppercase}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);max-width:356px;margin:32px auto 0;font-size:28px;line-height:1.25;font-variant-numeric:tabular-nums}
+.clock div+div{border-left:1px solid #c9a46a70}
+.clock small{font-size:9px;letter-spacing:.09em;margin-top:6px}
+.events{padding:68px var(--lane) 4px}
+.timeline{margin:32px auto;max-width:326px;--space:clamp(18px,3.5svh,35px)}
+article{display:grid;justify-items:center;gap:8px}
+article>svg,.directions svg{color:#b38a48}
+article h3{font-size:20px;line-height:1.35;margin:4px 0}
+article strong{font-size:22px;line-height:1.2}
+article p{font-size:14px;margin:0;line-height:1.65;text-wrap:balance}
+.directions,.action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:6px;letter-spacing:.14em}
+.directions svg{width:17px;height:17px}
+.vows{isolation:isolate;position:relative;
+ margin:calc(2 * var(--space) + 32px) auto;padding:36px 10px 18px}
+.vows:before,.vows:after{position:absolute;content:"";height:calc(var(--space) * 2);width:1px;left:50%;background:var(--gold)}
+.vows:before{bottom:100%}
+.vows:after{top:100%}
+.action{border:1px solid var(--gold);padding:0 20px;border-radius:24px;font-size:10px}
+.action:hover,.directions:hover{background:#c9a46a18}
+.closing-spray{display:block;object-fit:contain;margin:18px auto 105px}
+:is(.events,.save):lang(ta) *{letter-spacing:0}
+@media(max-width:360px){.clock small,.date small{letter-spacing:0}.date{gap:8px}.timeline small{letter-spacing:.06em}}
+@media(max-height:700px){article{gap:5px}.timeline{--space:14px;margin-block:20px}.events{padding-top:48px}}
+.inscription{position:absolute;inset:0 0 auto;width:100%;height:auto;pointer-events:none}
+.vows .stone{position:absolute;z-index:-1;pointer-events:none;background:url(/arch.png) center/100% 100% no-repeat}
+.vows .stone{inset:-4% -5% 0;opacity:.46}
+.stone{mask-image:linear-gradient(black 84%,transparent 100%)}
+.hero{background:var(--ivory);color:#15346a}
+.inscription .ampersand{fill:#edc674}
+nav button{color:#15346a;border-color:#15346a99;background:#fff6de45}
+nav .lang b[aria-current=true]{color:#15346a}
+nav .lang b[aria-current=false]{color:#405777}
+nav .lang i{background:#15346a60}
+
+:is(.paper,.events){text-shadow:0 1px 4px #fff9ec,0 0 8px var(--ivory)}
+:is(.family-person,.family-text p,.save h2,.save [role=status],.events h2,article p,article h3,article strong,article small,.directions,.action,.untie small){
+ position:relative;isolation:isolate
+}
+:is(.family-person,.family-text p,.save h2,.save [role=status],.events h2,article p,article h3,article strong,article small,.directions,.action,.untie small)::after{
+ content:"";position:absolute;pointer-events:none;z-index:-1;
+ left:50%;top:50%;transform:translate(-50%,-50%);width:min(140%,400px);height:180%;
+ background:radial-gradient(ellipse closest-side,#faf5e98c 12%,#faf5e964 55%,transparent)
+}
+.events article{background:transparent}
+/* Blend the upper sky only. The portrait and garden share one painted surface. */
+main>.hero{
+ padding-top:7%;
+ background:#d4dff3
+}
+.hero .painting{
+ -webkit-mask-image:linear-gradient(transparent,#000 15%);
+ mask-image:linear-gradient(transparent,#000 15%)
+}
+@media(max-width:480px){
+ main>.hero{margin-top:0;padding-top:calc(7% + env(safe-area-inset-top))}
+ .hero .inscription{top:env(safe-area-inset-top)}
+ nav{top:calc(10px + env(safe-area-inset-top))}
+}
+.hero .inscription{
+ font-family:Marcellus,'Noto Serif Tamil',serif;font-weight:400;color:#183860;
+ text-shadow:0 1px 3px #fff9
+}
+.hero::before{
+ content:"";position:absolute;inset:0 0 auto;height:calc(46% + env(safe-area-inset-top));
+ background:linear-gradient(180deg,#94caff45,transparent);
+ pointer-events:none
+}
+.family-text{position:relative}
+.family-text canvas{position:absolute;pointer-events:none;z-index:2}
+.garden-depth{position:absolute;inset:-26px -6px -10px;background:url(/rose-path.webp) left 46%/106% auto no-repeat;transform:translate3d(var(--depth-x,0px),var(--depth-y,0px),0);transition:transform .35s ease-out}
+main>.hero{isolation:isolate}
+.hero .inscription{filter:none}
+.portrait-depth{position:relative}
+.garden-seam img{scale:1.015;translate:0 calc(var(--depth-y,0px) * -.25);filter:drop-shadow(0 7px 6px #58391459)}
+.garden-seam{overflow:visible;clip-path:inset(-400px 0)}
+.leaf-stream{position:absolute;left:0;pointer-events:none;z-index:3}
+.paper,.events{
+ --family-type:'EB Garamond','Noto Serif Tamil',Georgia,serif;
+ --blue:#183b2d;--gold:#886027;
+ font-family:var(--family-type);font-weight:500;color:var(--blue);
+}
+.paper .families,.families .family-person h2,.family-amp,.paper h2,.events :is(h2,h3,strong){font-family:var(--family-type);font-weight:500}
+.paper .families,.events article p{font-size:16px}
+.paper .family-person h2,.paper .family-label,.events h3,.directions,.action{font-weight:600}
+.paper .relation,.paper .family-amp,.events article small,.save [role=status]>small{color:#754816;font-weight:600}
+.paper .family-label,.paper .relation,.events article small,.directions,.action{font-size:12px}
+.paper .family-label{max-width:265px}
+.paper .clock small{font-size:10px}
+@media(prefers-reduced-motion:reduce){.garden-depth,.garden-seam img{--depth-x:0px;--depth-y:0px}}
+/* Place the sky shading behind the portrait. */
+.hero::before{z-index:1}
+.portrait-depth{z-index:2}
+.hero .inscription{z-index:3}
+.inscription .ampersand{fill:url(#gilded)}
+.inscription .citation{fill:#30496b}
+.first-name,.second-name{text-shadow:0 1px 1px #fffc,0 2px 5px #18386016}
+.rose-bank{position:relative;perspective:680px;transform:translateY(-57%)}
+.rose-bank img{transform:none}
+.rose-bank i{
+ position:absolute;top:17%;width:32%;height:54%;
+ background:url(/roses.png) center/contain no-repeat;
+ filter:drop-shadow(1px 4px 3px #442d1370);
+ transform-origin:50% 70%;
+}
+.rose-left{left:-9%;rotate:27deg}
+.rose-right{right:-8%;rotate:-24deg;scale:-1 1}
+@media(prefers-reduced-motion:no-preference){
+ .inscription> :is(text,g){animation:sky-reveal .84s ease-out var(--enter,0s) backwards}
+ .sealed main:not(.entering) .inscription> :is(text,g){animation-play-state:paused}
+ .citation{--enter:.16s}
+ .first-name{--enter:.36s}
+ .flourish,.ampersand{--enter:.58s}
+ .second-name{--enter:.76s}
+ .announcement{--enter:1s}
+ .inscription .glint{transform-box:fill-box;transform-origin:center;animation:glimmer 3.6s ease-in-out infinite}
+ .rose-bank img{animation:flower-breeze 7s ease-in-out infinite}
+ .rose-bank i{animation:spray-breeze 5.8s ease-in-out infinite}
+ .rose-bank .rose-right{animation-duration:6.7s;animation-delay:-2.2s}
+ .family-arch:after,.closing-spray{animation:small-breeze 6s ease-in-out infinite}
+}
+@keyframes sky-reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glimmer{0%,65%,100%{opacity:.5;transform:scale(.75)}80%{opacity:1;transform:scale(1.3)}}
+@keyframes flower-breeze{
+ 0%,100%{transform:rotateX(-3deg) rotateZ(-.4deg)}
+ 50%{transform:translate3d(.35%,1.5%,3px) rotateX(5deg) rotateZ(.45deg)}
+}
+@keyframes spray-breeze{
+ 0%,100%{transform:translate3d(-2%,2%,12px) rotateX(7deg) rotateZ(-3deg)}
+ 52%{transform:translate3d(2%,-6%,24px) rotateX(-8deg) rotateZ(4deg)}
+}
+@keyframes small-breeze{0%,100%{rotate:-1.5deg}50%{rotate:1.5deg}}
+main{--chapel-size:clamp(132px,39vw,182px)}
+.garden-path{
+ position:absolute;inset:0 auto calc(var(--chapel-size) * .86 + var(--closing-space) + env(safe-area-inset-bottom)) 50%;
+ width:clamp(68px,19vw,90px);transform:translateX(-50%);pointer-events:none;z-index:-2;
+ background:#f6e6c8cc;
+ mask-image:linear-gradient(90deg,transparent,#0007 9%,black 19% 81%,#0007 91%,transparent);
+}
+.chapel-stop{height:var(--chapel-size);position:relative}
+.chapel-stop img{display:block;margin:auto;width:var(--chapel-size);height:var(--chapel-size);object-fit:contain;filter:drop-shadow(1px 5px 4px #5d431e45)}
+/* Keep the meadow and path in the same scrolling coordinate system. */
+.garden-journey{position:relative}
+.meadow{position:absolute;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:#f1e7b8}
+.meadow i{position:absolute;inset:0 0 auto;height:38%;background:url(/meadow.webp) center center/cover no-repeat}
+.meadow i+i{top:31%;mask-image:linear-gradient(transparent,black 18%)}
+.meadow i:nth-child(2){transform:scaleX(-1);background-position:50% 67%}
+.meadow i:last-child{top:62%;background-position:center bottom}
+/* Tuck the stems beneath the portrait garland and leave the lane clear. */
+.jasmine-trails{
+ position:absolute;inset:0 0 auto;z-index:-2;pointer-events:none;
+ height:min(32vw,17svh,160px);overflow:hidden;
+}
+.jasmine-trails i{
+ position:absolute;top:-17%;left:0;height:100%;aspect-ratio:1.5;
+ background:url(/jasmine-trails.webp) left top/200% 100% no-repeat;
+ transform-origin:20% 12%;filter:drop-shadow(0 2px 1px #51471926)
+}
+.jasmine-trails i+i{left:auto;right:0;background-position:right top;transform-origin:80% 12%}
+@media(prefers-reduced-motion:no-preference){
+ .jasmine-trails i{animation:vine-sway 6.5s ease-in-out infinite alternate}
+ .jasmine-trails i+i{animation-duration:5.3s;animation-delay:-3s}
+}
+@keyframes vine-sway{from{rotate:-1.4deg}to{rotate:1.6deg}}
+/* Preserve the original facial features inside the painted contours. */
+@supports (mask-image:radial-gradient(black,transparent)) or (-webkit-mask-image:radial-gradient(black,transparent)){
+ .portrait-depth::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:url(/pearl-portrait.jpg) center/100% 100% no-repeat;
+  --features:radial-gradient(ellipse 10% 10% at 34% 63%,black 67%,transparent 100%),
+             radial-gradient(ellipse 10.6% 10.6% at 59.5% 53.5%,black 65%,transparent 100%);
+  -webkit-mask-image:var(--features);mask-image:var(--features)
+ }
+}
+main{--closing-space:106px}
+main:lang(ta){--closing-space:165px}
+.farewell{
+ display:grid;place-items:center;text-align:center;text-wrap:balance;
+ height:calc(var(--closing-space) + env(safe-area-inset-bottom));
+ padding:0 48px calc(18px + env(safe-area-inset-bottom));
+ font:500 clamp(20px,5.6vw,24px)/1.25 'EB Garamond','Noto Serif Tamil',serif;
+ color:#183b2d;text-shadow:0 1px 4px #fff9ec,0 0 8px var(--ivory);
+ background:radial-gradient(ellipse closest-side,#fff7dfed,#fff7dfa3 70%,transparent);
+}
+.farewell:lang(ta){font-size:15px;line-height:1.65}
